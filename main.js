@@ -2,8 +2,8 @@
 let contacts = [];
 
 const newContact = {
-            id: Date.now(),
-            name: "Name[0]",
+            frontend: 'Svitlana Chepurna',
+            backend: 'Oleksandr Ivanov',
             linkedIn: "Profile-link[0]",
             email: "email[0]"
         };

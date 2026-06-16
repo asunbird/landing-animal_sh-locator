@@ -12,49 +12,41 @@
     <!-- Jost Font -->
     <link
       href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
+      rel="stylesheet"/>
     <!-- Jost Font -->
-   
     <link rel="stylesheet" href="reset-style.css" />
     <link rel="stylesheet" href="styles.css" />
     <title>PAWS WITHOUT BORDERS</title>
   </head>
+
   <body>
-    <div id="root" class="main-bg">
-      <header>
-        <h1 class="main-title jost-700" >Welcome</h1>
-      </header>
-      <nav>
-        <ul  class="main-text libre-franklin-700">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-        <!-- A Search form: another common non-linear
-            way to navigate through a site.
-        <form>
-          <input type="search" name="q" placeholder="Search query" />
-          <input type="submit" value="Go!" />
-        </form>
-        -->
-      </nav>
+    <div id="root" class="main-bg flex-box">
+      <section id="hero" class="flex-box">
+          <header class="flex-box">
+            <nav class="flex-box margin-top-28 nav-links">
+            <ul  class="main-text libre-franklin-700 flex-box-row">
+              <li><a href="#">About</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </nav>
+            <h1 class="main-title jost-700" >Welcome</h1>
+          </header>
 
-      <main>
-          <section id="hero" >
-            <div>
-              <img src="" alt="qr-code">
-            </div>
-            <div>
-              <img src="" alt="screen">
-            </div>
-          </section>
-      </main>
+          <main class="flex-box">
+              
+                <div class="flex-box main-text">
+                  <a href="www.petmap.es">petmap.es</a>
+                </div>
+                
+              
+          </main>
 
-      <footer>
-          <div>
-              <p>©Copyright 2026</p>
-          </div>
-      </footer>
+          <footer class="flex-box margin-top-28">
+              <div class="flex-box margin-bottom-28">
+                  <p>©Copyright 2026</p>
+              </div>
+          </footer>
+      </section>
     </div>
     <script type="module" src="main.js"></script>
   </body>
